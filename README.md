@@ -435,6 +435,7 @@ void capitalizeWordEdges(char str[]) {
     printf("Modified string: %s\n", str);
 }
 
+
 # Output:<img width="1776" height="867" alt="image" src="https://github.com/user-attachments/assets/afa33fa4-14e6-416a-b114-4b852fc88feb" />
 
 # Result: 
